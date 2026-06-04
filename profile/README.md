@@ -31,7 +31,7 @@ Built for:
 
 MCP Server
 
-The TrustInfra MCP Server enables applications and agents to query contextual trust data in real time.
+The Intuition MCP Server enables applications and agents to query contextual trust data in real time.
 
 Features include:
 
